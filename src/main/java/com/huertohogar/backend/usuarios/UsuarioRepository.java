@@ -1,5 +1,6 @@
 package com.huertohogar.backend.usuarios;
 
+
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.Optional;
 // interfaz. Spring Data JPA se encarga de crear la implementacion automaticamente, 
